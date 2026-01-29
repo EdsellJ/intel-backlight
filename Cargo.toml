@@ -1,0 +1,10 @@
+[package]
+name = "intel_backlight"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "bright"
+path = "src/main.rs"
+
+[dependencies]
